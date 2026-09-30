@@ -1,12 +1,12 @@
 {
   "name": "Daniyal Ali Dana - Portfolio",
   "short_name": "Portfolio",
-  "description": "AI/ML Developer Portfolio - Daniyal Ali Dana",
+  "description": "ML Dataset Engineer Portfolio - Daniyal Ali Dana",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#6366f1",
-  "background_color": "#ffffff",
+  "theme_color": "#636B2F",
+  "background_color": "#F6F7EE",
   "orientation": "portrait-primary",
   "icons": [
     {

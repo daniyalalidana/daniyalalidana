@@ -3,48 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Not Found - Daniyal Ali Dana Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .error-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            text-align: center;
-        }
-        .error-code {
-            font-size: 6rem;
-            color: var(--color-primary);
-            font-weight: 800;
-            margin-bottom: 1rem;
-        }
-        .error-message {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-        }
-        .error-link {
-            display: inline-block;
-        }
-    </style>
+    <title>Page Not Found | Daniyal Ali Dana</title>
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') {
+                t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">DAD</div>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo"><span class="logo-mark">~/</span>daniyal</a>
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
-    </nav>
-    
-    <main>
-        <section class="error-container">
-            <div class="error-code">404</div>
-            <h1 class="error-message">Page Not Found</h1>
-            <p>Sorry, the page you're looking for doesn't exist.</p>
-            <a href="/" class="btn btn-primary error-link">Back to Home</a>
-        </section>
+    </header>
+
+    <main class="container error-page">
+        <p class="error-code">error 404: not_found</p>
+        <h1>This page doesn't exist.</h1>
+        <p>The link may be broken, or the page may have moved.</p>
+        <a href="/" class="btn btn-primary">Back to home</a>
     </main>
-    
-    <script src="script.js"></script>
+
+    <script src="/script.js" defer></script>
 </body>
 </html>

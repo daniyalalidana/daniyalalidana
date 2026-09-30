@@ -1,36 +1,50 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal Ali Dana | ML Dataset Engineer</title>
     <meta name="description" content="Daniyal Ali Dana - ML Dataset Engineer | 100% Job Success on Upwork | Data Collection, Cleaning & Preprocessing | IBM Certified | 5★ Rating">
     <meta name="keywords" content="ML Dataset Engineer, Data Collection, Data Cleaning, Data Preprocessing, Machine Learning, Python, Upwork Freelancer">
     <meta name="author" content="Daniyal Ali Dana">
-    <meta name="theme-color" content="#6366f1">
-    
-    <!-- Open Graph for Social Media -->
+    <meta name="theme-color" content="#F6F7EE" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1C1E12" media="(prefers-color-scheme: dark)">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Daniyal Ali Dana - ML Dataset Engineer | 100% Job Success">
     <meta property="og:description" content="Expert ML Dataset Engineer: Data Collection, Cleaning & Preprocessing. 100% Job Success on Upwork | IBM Certified | 5★ Rating">
     <meta property="og:image" content="https://daniyalalidana.github.io/images/profile.jpg">
     <meta property="og:url" content="https://daniyalalidana.github.io/">
-    
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Daniyal Ali Dana - ML Dataset Engineer">
     <meta name="twitter:description" content="Expert ML Dataset Engineer: Data Collection, Cleaning & Preprocessing. 100% Job Success | 5★ Rating | IBM Certified">
     <meta name="twitter:image" content="https://daniyalalidana.github.io/images/profile.jpg">
-    
-    <!-- Canonical URL -->
+
     <link rel="canonical" href="https://daniyalalidana.github.io/">
-    
-    <!-- Font Awesome Icons -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Set theme before first paint to avoid a flash -->
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') {
+                t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Stylesheets -->
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- JSON-LD Structured Data -->
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -47,512 +61,396 @@
         "knowsAbout": ["Machine Learning", "Data Collection", "Data Cleaning", "Data Preprocessing", "Python", "Data Science"]
     }
     </script>
-    
-    <title>Daniyal Ali Dana | AI/ML Developer Portfolio</title>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar" role="navigation">
-        <div class="nav-container">
-            <div class="logo">DAD</div>
-            
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-            
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            
-            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                <i class="fas fa-moon"></i>
-            </button>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Home">
+                <span class="logo-mark">~/</span>daniyal
+            </a>
+
+            <nav aria-label="Primary">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#skills" class="nav-link">Stack</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire me</a>
+                <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
-    </nav>
-    
-    <main>
-        <!-- Hero Section -->
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
         <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-left">
-                    <div class="status-badge">✨ 100% Job Success on Upwork • 5★ Rating</div>
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="availability"><span class="dot" aria-hidden="true"></span>Available for new projects</p>
                     <h1>Daniyal Ali Dana</h1>
-                    <p class="subtitle">ML Dataset Engineer • Data Science Specialist</p>
-                    <p class="description">I build datasets that ML models actually train well on. If your model is underperforming, it's probably a data problem. I handle the full data pipeline — collection, cleaning, structuring, and validation — so your team can focus on modeling, not fixing CSVs.</p>
-                    <div class="cta-buttons">
-                        <a href="https://www.upwork.com/freelancers/daniyalalidana" class="btn btn-primary" target="_blank">Hire on Upwork</a>
-                        <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                    <p class="hero-role">ML Dataset Engineer <span class="sep">/</span> Data Science</p>
+                    <p class="hero-lead">I build datasets that ML models actually train well on. If your model is underperforming, it's probably a data problem. I handle the full pipeline — collection, cleaning, structuring, and validation — so your team can focus on modeling, not fixing CSVs.</p>
+                    <div class="hero-actions">
+                        <a href="https://www.upwork.com/freelancers/daniyalalidana" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Hire on Upwork</a>
+                        <a href="#work" class="btn btn-secondary">View my work</a>
                     </div>
-                    <div class="trust-badges">
-                        <div class="badge"><i class="fas fa-trophy"></i> 100% Success</div>
-                        <div class="badge"><i class="fas fa-star"></i> 5★ Rating (3 Reviews)</div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/daniyalalidana" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                        <a href="https://linkedin.com/in/daniyalalidana" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://www.upwork.com/freelancers/daniyalalidana" target="_blank" rel="noopener noreferrer"><i class="fas fa-briefcase"></i></a>
-                    </div>
+                    <ul class="hero-meta">
+                        <li><i class="fas fa-location-dot" aria-hidden="true"></i> Pakistan · GMT+5</li>
+                        <li><i class="fas fa-clock" aria-hidden="true"></i> Replies within 4 hrs</li>
+                        <li class="hero-social">
+                            <a href="https://github.com/daniyalalidana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/in/daniyalalidana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </li>
+                    </ul>
                 </div>
-                <div class="hero-right">
-                    <div class="profile-box">
-                        <img src="images/profile.jpg" alt="Daniyal Ali Dana">
-                    </div>
+                <div class="hero-photo">
+                    <img src="images/profile.jpg" alt="Portrait of Daniyal Ali Dana" width="420" height="420">
                 </div>
             </div>
-        </section>
-        
-        <!-- Services Section -->
-        <section id="services" class="services">
+
             <div class="container">
-                <h2>Fixed-Price Services</h2>
-                <p class="section-desc">Get accurate data, fast delivery, guaranteed quality</p>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <h3><i class="fas fa-file-pdf"></i> PDF Data Extraction</h3>
-                        <p>Extract and structure training data from PDF documents. Delivered as labeled, model-ready CSV files.</p>
-                        <div class="service-details">
-                            <div class="price">From $40</div>
-                            <div class="time">2 days delivery</div>
-                        </div>
-                        <p class="service-includes">Includes: Extraction • Structuring • Labeling • Quality Check</p>
-                    </div>
-                    
-                    <div class="service-card">
-                        <h3><i class="fas fa-sheet-task"></i> Clean Dataset + Regression Model</h3>
-                        <p>Get a clean dataset and logistic regression model in Python. Production-ready with full documentation.</p>
-                        <div class="service-details">
-                            <div class="price">From $5</div>
-                            <div class="time">1 day delivery</div>
-                        </div>
-                        <p class="service-includes">Includes: Cleaning • Model • Testing • README</p>
-                    </div>
-                    
-                    <div class="service-card">
-                        <h3><i class="fas fa-images"></i> Image Dataset Organization</h3>
-                        <p>Collect, organize, and validate image datasets with metadata mapping. Zero quality rejections guaranteed.</p>
-                        <div class="service-details">
-                            <div class="price">From $50+</div>
-                            <div class="time">Custom timeline</div>
-                        </div>
-                        <p class="service-includes">Includes: Collection • Organization • Metadata • QA Report</p>
-                    </div>
-                </div>
-                <div class="services-cta">
-                    <p>Custom requirements? <a href="#contact">Get a personalized quote →</a></p>
-                </div>
+                <dl class="stat-strip">
+                    <div><dt>Job success</dt><dd>100%</dd></div>
+                    <div><dt>Client rating</dt><dd>5.0<span>/5</span></dd></div>
+                    <div><dt>Projects delivered</dt><dd>4</dd></div>
+                    <div><dt>IBM certifications</dt><dd>2</dd></div>
+                </dl>
             </div>
         </section>
-        <section id="about" class="about">
+
+        <!-- About -->
+        <section id="about" class="section">
             <div class="container">
-                <h2>About Me</h2>
+                <div class="section-head">
+                    <span class="section-index">01</span>
+                    <h2>About</h2>
+                </div>
                 <div class="about-grid">
                     <div class="about-text">
-                        <p><strong>I build datasets that ML models actually train well on.</strong></p>
-                        <p>If your model is underperforming, it's probably a data problem. I specialize in collecting, cleaning, and preparing data at scale — so your team can focus on modeling, not fixing CSVs.</p>
-                        <p>With 3 completed 5★ projects on Upwork and 100% job success rate, I handle the full data pipeline: collection from scratch, deduplication, normalization, feature engineering, and quality validation.</p>
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <h3>3</h3>
-                                <p>5★ Projects</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3>100%</h3>
-                                <p>Success Rate</p>
-                            </div>
-                            <div class="stat-item">
-                                <h3>$125+</h3>
-                                <p>Total Earnings</p>
-                            </div>
-                        </div>
+                        <p class="about-lead">Most ML problems are data problems. I fix the data.</p>
+                        <p>I specialize in collecting, cleaning, and preparing data at scale. Every Upwork project I've completed has a 5★ rating, and my job success score is 100%.</p>
+                        <p>I cover the whole pipeline: collecting from scratch, deduplication, normalization, feature engineering and quality validation. You get a dataset that's documented, reproducible and ready to train on.</p>
+                        <p>I'm currently studying Computer Science with an AI focus at NUST and hold two IBM certifications in Python data analysis and machine learning.</p>
                     </div>
-                    <div class="about-highlights">
-                        <div class="highlight-card">
-                            <i class="fas fa-database"></i>
-                            <h3>Data Collection</h3>
-                            <p>Manual, API-based, research, or client-provided sources. Delivered at scale with full documentation.</p>
-                        </div>
-                        <div class="highlight-card">
-                            <i class="fas fa-spray-can"></i>
-                            <h3>Data Cleaning</h3>
-                            <p>Deduplication, normalization, missing value handling, format standardization for production.</p>
-                        </div>
-                        <div class="highlight-card">
-                            <i class="fas fa-check"></i>
-                            <h3>QA & Validation</h3>
-                            <p>Distribution checks, outlier detection, consistency audits. Zero rejections from clients.</p>
-                        </div>
-                    </div>
+                    <ul class="focus-list">
+                        <li>
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                            <div>
+                                <h3>Data collection</h3>
+                                <p>Manual, API-based, research, or client-provided sources. Delivered at scale with full documentation.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-broom" aria-hidden="true"></i>
+                            <div>
+                                <h3>Data cleaning</h3>
+                                <p>Deduplication, normalization, missing-value handling and format standardization for production.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-circle-check" aria-hidden="true"></i>
+                            <div>
+                                <h3>QA &amp; validation</h3>
+                                <p>Distribution checks, outlier detection and consistency audits. Zero rejections from clients.</p>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
-        
-        <!-- Skills Section -->
-        <section id="skills" class="skills">
+
+        <!-- Work -->
+        <section id="work" class="section section-alt">
             <div class="container">
-                <h2>Skills & Technologies</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="fas fa-code"></i>
-                        <h3>Programming Languages</h3>
-                        <p>Python, Java, C++, R, Bash</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-brain"></i>
-                        <h3>ML Techniques</h3>
-                        <p>K-Means, Logistic Regression, SVM, Decision Trees, Naive Bayes, Classification, Hyperparameter Tuning</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-database"></i>
-                        <h3>Data Tools</h3>
-                        <p>Pandas, NumPy, Scikit-learn, Jupyter, Excel, Google Sheets</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-chart-bar"></i>
-                        <h3>Visualization & BI</h3>
-                        <p>Matplotlib, Tableau, Data Distribution Analysis, EDA</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-cube"></i>
-                        <h3>Advanced Tools</h3>
-                        <p>YOLO, Tesseract OCR, Scrapy, MATLAB</p>
-                    </div>
-                    <div class="skill-card">
-                        <i class="fas fa-cogs"></i>
-                        <h3>Data Pipeline</h3>
-                        <p>Collection, Cleaning, Preprocessing, Feature Engineering, Validation, Training/Test Splits</p>
-                    </div>
+                <div class="section-head">
+                    <span class="section-index">02</span>
+                    <h2>Selected work</h2>
                 </div>
-            </div>
-        </section>
-        
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2>Featured Projects</h2>
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <div class="project-top">
-                            <i class="fas fa-briefcase"></i>
+                <div class="work-list">
+                    <article class="work-item">
+                        <div class="work-meta">
+                            <span>Apr 2026</span>
+                            <span class="work-rating"><i class="fas fa-star" aria-hidden="true"></i> 5.0</span>
+                        </div>
+                        <div class="work-body">
                             <h3>Body Measurement Dataset Collection</h3>
+                            <p>Collected 50+ image samples with body measurements and metadata for an AI body-measurement estimation model. Delivered with a full data dictionary and zero quality rejections from the client.</p>
+                            <ul class="tags">
+                                <li>Image collection</li><li>Metadata</li><li>QA validated</li>
+                            </ul>
                         </div>
-                        <p class="project-meta">Completed • Apr 2026 • 5★ Rating</p>
-                        <p>Collected 50+ image samples with body measurements and metadata for AI body-measurement estimation model. Zero quality rejections from client. Full documentation with data dictionary included.</p>
-                        <div class="tags">
-                            <span>Image Collection</span>
-                            <span>Metadata</span>
-                            <span>QA Validated</span>
-                            <span>$75</span>
-                        </div>
-                        <div class="status">✓ Completed - 5★</div>
                     </article>
-                    
-                    <article class="project-card">
-                        <div class="project-top">
-                            <i class="fas fa-tree"></i>
+
+                    <article class="work-item">
+                        <div class="work-meta">
+                            <span>Apr 2026</span>
+                            <span class="work-rating"><i class="fas fa-star" aria-hidden="true"></i> 5.0</span>
+                        </div>
+                        <div class="work-body">
                             <h3>Verified International Indoor Plants Dataset</h3>
+                            <p>Built a comprehensive indoor plants dataset with a full QA validation pipeline. Structured, labeled and model-ready as a CSV export.</p>
+                            <ul class="tags">
+                                <li>Data collection</li><li>Validation</li><li>CSV export</li>
+                            </ul>
                         </div>
-                        <p class="project-meta">Completed • Apr 2026 • 5★ Rating</p>
-                        <p>Created comprehensive indoor plants dataset with full QA validation pipeline. "Very Proficient and always successfully delivers positive results" - Client Testimonial. Structured, labeled, and model-ready.</p>
-                        <div class="tags">
-                            <span>Data Collection</span>
-                            <span>Validation</span>
-                            <span>CSV Export</span>
-                            <span>$50</span>
-                        </div>
-                        <div class="status">✓ Completed - 5★</div>
                     </article>
-                    
-                    <article class="project-card">
-                        <div class="project-top">
-                            <i class="fas fa-file-pdf"></i>
-                            <h3>PDF Data Extraction & Structuring</h3>
+
+                    <article class="work-item">
+                        <div class="work-meta">
+                            <span>Apr 2026</span>
+                            <span class="work-rating">Expert level</span>
                         </div>
-                        <p class="project-meta">Completed • Apr 2026 • Expert Level</p>
-                        <p>Extracted and structured training data from PDF documents for ML pipeline. Delivered labeled, model-ready CSV files with comprehensive documentation. Python-based extraction pipeline.</p>
-                        <div class="tags">
-                            <span>PDF Extraction</span>
-                            <span>Python</span>
-                            <span>CSV Output</span>
-                            <span>$10</span>
+                        <div class="work-body">
+                            <h3>PDF Data Extraction &amp; Structuring</h3>
+                            <p>Wrote a Python extraction pipeline that pulled training data from PDF documents and delivered labeled, model-ready CSV files with documentation.</p>
+                            <ul class="tags">
+                                <li>Python</li><li>PDF extraction</li><li>CSV output</li>
+                            </ul>
                         </div>
-                        <div class="status">✓ Completed - Expert</div>
                     </article>
-                    
-                    <article class="project-card">
-                        <div class="project-top">
-                            <i class="fas fa-chart-line"></i>
+
+                    <article class="work-item">
+                        <div class="work-meta">
+                            <span>Mar 2026</span>
+                            <span class="work-rating"><i class="fas fa-star" aria-hidden="true"></i> 5.0</span>
+                        </div>
+                        <div class="work-body">
                             <h3>Customer Churn Prediction Model</h3>
+                            <p>End-to-end data cleaning and logistic regression model: preprocessing, feature scaling and model evaluation. Shipped production-ready with a full README.</p>
+                            <ul class="tags">
+                                <li>Python</li><li>Scikit-learn</li><li>Logistic regression</li><li>Data cleaning</li>
+                            </ul>
                         </div>
-                        <p class="project-meta">Completed • Mar 2026 • 5★ Rating</p>
-                        <p>End-to-end data cleaning and logistic regression model development. Cleaned dataset with proper preprocessing, feature scaling, and model evaluation. Production-ready with full README documentation.</p>
-                        <div class="tags">
-                            <span>Data Cleaning</span>
-                            <span>Logistic Regression</span>
-                            <span>Python</span>
-                            <span>Scikit-learn</span>
-                        </div>
-                        <div class="status">✓ Completed - 5★</div>
                     </article>
                 </div>
             </div>
         </section>
-        
-        <!-- Experience Timeline Section -->
-        <section id="experience" class="experience">
+
+        <!-- Stack -->
+        <section id="skills" class="section">
             <div class="container">
-                <h2>Professional Journey</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>ML Dataset Engineer</h3>
-                            <p class="timeline-date">January 2026 - Present</p>
-                            <p>Specialized in AI data collection, cleaning, and preprocessing. 100% job success on Upwork with 5★ rating from all completed projects. Delivered model-ready datasets for various ML applications.</p>
-                            <div class="timeline-tags">
-                                <span>Data Collection</span>
-                                <span>Data Cleaning</span>
-                                <span>100% Success</span>
-                                <span>Upwork</span>
-                            </div>
-                        </div>
+                <div class="section-head">
+                    <span class="section-index">03</span>
+                    <h2>Stack</h2>
+                </div>
+                <dl class="stack-table">
+                    <div class="stack-row">
+                        <dt>Languages</dt>
+                        <dd><ul class="tags"><li>Python</li><li>Java</li><li>C++</li><li>R</li><li>Bash</li></ul></dd>
                     </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>PDF Data Extraction Specialist</h3>
-                            <p class="timeline-date">January 2026 - Present</p>
-                            <p>Python-based data extraction from PDFs, websites, and documents. Delivered clean, structured, and model-ready data. Expert-level project with successful client handoff.</p>
-                            <div class="timeline-tags">
-                                <span>Python</span>
-                                <span>PDF Extraction</span>
-                                <span>Data Structuring</span>
-                                <span>Upwork</span>
-                            </div>
-                        </div>
+                    <div class="stack-row">
+                        <dt>Data tools</dt>
+                        <dd><ul class="tags"><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Jupyter</li><li>Excel</li><li>Google Sheets</li></ul></dd>
                     </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>IBM Certified Data Analyst</h3>
-                            <p class="timeline-date">February 2026</p>
-                            <p>IBM Data Analysis Using Python certification. Demonstrated expertise in using Python for data analysis, statistical methods, visualization, and business insights.</p>
-                            <div class="timeline-tags">
-                                <span>IBM Certification</span>
-                                <span>Python</span>
-                                <span>Data Analysis</span>
-                                <span>Verified</span>
-                            </div>
-                        </div>
+                    <div class="stack-row">
+                        <dt>ML techniques</dt>
+                        <dd><ul class="tags"><li>K-Means</li><li>Logistic Regression</li><li>SVM</li><li>Decision Trees</li><li>Naive Bayes</li><li>Hyperparameter Tuning</li></ul></dd>
                     </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>IBM Machine Learning Specialist</h3>
-                            <p class="timeline-date">January 2026</p>
-                            <p>IBM Machine Learning with Python - Level 1 certification. Completed comprehensive ML training covering algorithms, model development, and optimization techniques.</p>
-                            <div class="timeline-tags">
-                                <span>IBM Certification</span>
-                                <span>Machine Learning</span>
-                                <span>Python</span>
-                                <span>Verified</span>
-                            </div>
-                        </div>
+                    <div class="stack-row">
+                        <dt>Vision &amp; extraction</dt>
+                        <dd><ul class="tags"><li>YOLO</li><li>Tesseract OCR</li><li>Scrapy</li><li>MATLAB</li></ul></dd>
                     </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>NUST Bachelor's Program - AI</h3>
-                            <p class="timeline-date">2023 - 2027 (3rd Semester)</p>
-                            <p>Pursuing Bachelor of Computer Science with focus on Artificial Intelligence at National University of Sciences & Technology. Strong foundation in algorithms, data structures, and AI principles.</p>
-                            <div class="timeline-tags">
-                                <span>NUST</span>
-                                <span>AI Focus</span>
-                                <span>Active Student</span>
-                                <span>Full-time</span>
-                            </div>
-                        </div>
+                    <div class="stack-row">
+                        <dt>Visualization</dt>
+                        <dd><ul class="tags"><li>Matplotlib</li><li>Tableau</li><li>EDA</li><li>Distribution analysis</li></ul></dd>
                     </div>
+                    <div class="stack-row">
+                        <dt>Pipeline</dt>
+                        <dd><ul class="tags"><li>Collection</li><li>Cleaning</li><li>Preprocessing</li><li>Feature engineering</li><li>Validation</li><li>Train/test splits</li></ul></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">04</span>
+                    <h2>Experience &amp; education</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <p class="timeline-date">Jan 2026 — Present</p>
+                        <div>
+                            <h3>ML Dataset Engineer <span class="org">· Freelance, Upwork</span></h3>
+                            <p>AI data collection, cleaning and preprocessing. Delivered model-ready datasets for a range of ML applications, with a 100% job success score and a 5★ rating on every completed project.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="timeline-date">Jan 2026 — Present</p>
+                        <div>
+                            <h3>PDF Data Extraction Specialist <span class="org">· Freelance, Upwork</span></h3>
+                            <p>Python-based extraction from PDFs, websites and documents into clean, structured, model-ready data.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="timeline-date">Feb 2026</p>
+                        <div>
+                            <h3>Data Analysis with Python <span class="org">· IBM Certification</span></h3>
+                            <p>Python for data analysis, statistical methods, visualization and business insights.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="timeline-date">Jan 2026</p>
+                        <div>
+                            <h3>Machine Learning with Python <span class="org">· IBM Certification</span></h3>
+                            <p>Covered ML algorithms, model development and optimization techniques.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="timeline-date">2023 — 2027</p>
+                        <div>
+                            <h3>BS Computer Science (AI) <span class="org">· NUST</span></h3>
+                            <p>National University of Sciences &amp; Technology, focusing on algorithms, data structures and AI.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-index">05</span>
+                    <h2>Services</h2>
+                </div>
+                <p class="section-desc">Fixed-price packages with clear deliverables. Need something else? <a href="#contact">Ask for a custom quote</a>.</p>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <i class="fas fa-file-pdf service-icon" aria-hidden="true"></i>
+                        <h3>PDF Data Extraction</h3>
+                        <p>Extract and structure training data from PDF documents. Delivered as labeled, model-ready CSV files.</p>
+                        <ul class="service-includes">
+                            <li>Extraction</li><li>Structuring</li><li>Labeling</li><li>Quality check</li>
+                        </ul>
+                        <div class="service-foot">
+                            <span class="price">From $40</span>
+                            <span class="time">2-day delivery</span>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-table service-icon" aria-hidden="true"></i>
+                        <h3>Clean Dataset + Regression Model</h3>
+                        <p>A clean dataset and a logistic regression model in Python. Production-ready with full documentation.</p>
+                        <ul class="service-includes">
+                            <li>Cleaning</li><li>Model</li><li>Testing</li><li>README</li>
+                        </ul>
+                        <div class="service-foot">
+                            <span class="price">From $5</span>
+                            <span class="time">1-day delivery</span>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-images service-icon" aria-hidden="true"></i>
+                        <h3>Image Dataset Organization</h3>
+                        <p>Collect, organize and validate image datasets with metadata mapping. Zero quality rejections guaranteed.</p>
+                        <ul class="service-includes">
+                            <li>Collection</li><li>Organization</li><li>Metadata</li><li>QA report</li>
+                        </ul>
+                        <div class="service-foot">
+                            <span class="price">From $50</span>
+                            <span class="time">Custom timeline</span>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
-        
-        <!-- Testimonials Section -->
-        <section id="testimonials" class="testimonials">
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section section-alt">
             <div class="container">
-                <h2>Client Testimonials</h2>
-                <p class="section-desc">5★ feedback from verified Upwork clients</p>
+                <div class="section-head">
+                    <span class="section-index">06</span>
+                    <h2>What clients say</h2>
+                </div>
                 <div class="testimonials-grid">
-                    <div class="testimonial-card">
-                        <div class="rating">
+                    <figure class="testimonial">
+                        <div class="rating" aria-label="5 out of 5 stars">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="testimonial-text">"Very Proficient and always successfully delivers positive results. Excellent work on the Indoor Plants Dataset - perfectly structured and validated."</p>
-                        <div class="testimonial-author">
-                            <h4>Verified Upwork Client</h4>
-                            <p>Indoor Plants Dataset Project • Apr 2026</p>
-                        </div>
-                    </div>
-                    
-                    <div class="testimonial-card">
-                        <div class="rating">
+                        <blockquote>"Very Proficient and always successfully delivers positive results. Excellent work on the Indoor Plants Dataset - perfectly structured and validated."</blockquote>
+                        <figcaption><strong>Verified Upwork Client</strong><span>Indoor Plants Dataset · Apr 2026</span></figcaption>
+                    </figure>
+                    <figure class="testimonial">
+                        <div class="rating" aria-label="5 out of 5 stars">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="testimonial-text">"Zero quality rejections on the body measurement dataset. Daniyal delivered exactly what was needed - 50+ image samples with perfect metadata mapping. Highly professional."</p>
-                        <div class="testimonial-author">
-                            <h4>AI Model Developer</h4>
-                            <p>Body Measurement Dataset • Apr 2026</p>
-                        </div>
-                    </div>
-                    
-                    <div class="testimonial-card">
-                        <div class="rating">
+                        <blockquote>"Zero quality rejections on the body measurement dataset. Daniyal delivered exactly what was needed - 50+ image samples with perfect metadata mapping. Highly professional."</blockquote>
+                        <figcaption><strong>AI Model Developer</strong><span>Body Measurement Dataset · Apr 2026</span></figcaption>
+                    </figure>
+                    <figure class="testimonial">
+                        <div class="rating" aria-label="5 out of 5 stars">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="testimonial-text">"Exceptional data extraction and structuring from PDFs. Delivered clean CSV files ready for training immediately. Great communication throughout the project."</p>
-                        <div class="testimonial-author">
-                            <h4>ML Pipeline Lead</h4>
-                            <p>PDF Data Extraction Project • Apr 2026</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-stats">
-                    <div class="stat">
-                        <h3>100%</h3>
-                        <p>Job Success Rate</p>
-                    </div>
-                    <div class="stat">
-                        <h3>3</h3>
-                        <p>5★ Reviews</p>
-                    </div>
-                    <div class="stat">
-                        <h3>0-4 hrs</h3>
-                        <p>Avg Response Time</p>
-                    </div>
+                        <blockquote>"Exceptional data extraction and structuring from PDFs. Delivered clean CSV files ready for training immediately. Great communication throughout the project."</blockquote>
+                        <figcaption><strong>ML Pipeline Lead</strong><span>PDF Data Extraction · Apr 2026</span></figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
-        
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Get In Touch</h2>
-                <p class="section-desc">Let's work together to build something amazing</p>
-                
-                <div class="contact-grid">
-                    <div class="contact-left">
-                        <div class="contact-method">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h3>Email</h3>
-                                <a href="mailto:daniyalalidana193@gmail.com">daniyalalidana193@gmail.com</a>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fab fa-github"></i>
-                            <div>
-                                <h3>GitHub</h3>
-                                <a href="https://github.com/daniyalalidana" target="_blank">github.com/daniyalalidana</a>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fab fa-linkedin"></i>
-                            <div>
-                                <h3>LinkedIn</h3>
-                                <a href="https://linkedin.com/in/daniyalalidana" target="_blank">linkedin.com/in/daniyalalidana</a>
-                            </div>
-                        </div>
-                        <div class="contact-method">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h3>Upwork</h3>
-                                <a href="https://www.upwork.com/freelancers/daniyalalidana" target="_blank">Hire me on Upwork</a>
-                            </div>
-                        </div>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <div class="section-head">
+                        <span class="section-index">07</span>
+                        <h2>Let's work together</h2>
                     </div>
-                    
-                    <form id="contactForm" class="contact-form" action="https://formspree.io/f/mgolaebq" method="POST">
-                        <div class="form-group">
-                            <input type="text" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" name="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <input type="hidden" name="_gotcha" style="display:none">
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                        <div id="formStatus" class="form-status"></div>
-                    </form>
+                    <p>Have a dataset that needs building or fixing? Tell me about the project and I'll get back to you within a few hours.</p>
+                    <ul class="contact-links">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:daniyalalidana193@gmail.com">daniyalalidana193@gmail.com</a></li>
+                        <li><i class="fab fa-github" aria-hidden="true"></i><a href="https://github.com/daniyalalidana" target="_blank" rel="noopener noreferrer">github.com/daniyalalidana</a></li>
+                        <li><i class="fab fa-linkedin" aria-hidden="true"></i><a href="https://linkedin.com/in/daniyalalidana" target="_blank" rel="noopener noreferrer">linkedin.com/in/daniyalalidana</a></li>
+                        <li><i class="fas fa-briefcase" aria-hidden="true"></i><a href="https://www.upwork.com/freelancers/daniyalalidana" target="_blank" rel="noopener noreferrer">Hire me on Upwork</a></li>
+                    </ul>
                 </div>
+
+                <form id="contactForm" class="contact-form" action="https://formspree.io/f/mgolaebq" method="POST">
+                    <div class="form-row">
+                        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+                        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+                    </div>
+                    <label>Subject<input type="text" name="subject" required></label>
+                    <label>Message<textarea name="message" rows="6" required></textarea></label>
+                    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <button type="submit" class="btn btn-primary">Send message</button>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
             </div>
         </section>
     </main>
-    
-    <!-- Footer -->
+
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-column">
-                    <h3>Daniyal Ali Dana</h3>
-                    <p>ML Dataset Engineer | 100% Job Success | IBM Certified | 5★ Rating</p>
-                    <div class="footer-social">
-                        <a href="https://www.upwork.com/freelancers/daniyalalidana" title="Upwork"><i class="fas fa-briefcase"></i></a>
-                        <a href="https://github.com/daniyalalidana" title="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://linkedin.com/in/daniyalalidana" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    </div>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">PDF Data Extraction</a></li>
-                        <li><a href="#services">Data Collection</a></li>
-                        <li><a href="#services">Data Cleaning</a></li>
-                        <li><a href="#services">ML Models</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Get In Touch</h4>
-                    <p>Email: <a href="mailto:daniyalalidana193@gmail.com">daniyalalidana193@gmail.com</a></p>
-                    <p>Location: Pakistan</p>
-                    <p><i class="fas fa-clock"></i> Timezone: GMT+5</p>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2026 Daniyal Ali Dana. All rights reserved. Built with modern web technologies.</p>
-                <p><a href="#home">Back to Top ↑</a></p>
-            </div>
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Daniyal Ali Dana</p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/daniyalalidana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                <li><a href="https://linkedin.com/in/daniyalalidana" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="https://www.upwork.com/freelancers/daniyalalidana" target="_blank" rel="noopener noreferrer" aria-label="Upwork"><i class="fas fa-briefcase"></i></a></li>
+                <li><a href="#home">Back to top ↑</a></li>
+            </ul>
         </div>
     </footer>
-    
-    <button id="backToTop" class="back-to-top" aria-label="Back to top">▲</button>
-    
+
     <script src="script.js" defer></script>
 </body>
 </html>
