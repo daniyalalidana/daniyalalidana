@@ -104,7 +104,7 @@ function initContactForm() {
             form.reset();
             setStatus('success', "Thanks! Your message is on its way. I'll reply within a few hours.");
         } catch (err) {
-            setStatus('error', 'Something went wrong. Please email me directly at daniyalalidana193@gmail.com.');
+            setStatus('error', 'Something went wrong. Please email me directly at daniyalalidana192@gmail.com.');
         } finally {
             button.disabled = false;
             button.textContent = label;
@@ -131,6 +131,7 @@ const REVEAL_GROUPS = [
 function initReveal() {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const strip = document.querySelector('.stat-strip');
+    if (strip) strip.removeAttribute('aria-busy');
     if (reducedMotion || !('IntersectionObserver' in window)) return;
 
     const observer = new IntersectionObserver((entries) => {
@@ -138,7 +139,6 @@ function initReveal() {
             if (!entry.isIntersecting) return;
             observer.unobserve(entry.target);
             if (entry.target === strip) {
-                countUpStats(strip);
                 return;
             }
             entry.target.classList.add('in');
@@ -163,29 +163,6 @@ function initReveal() {
     });
 
     if (strip) observer.observe(strip);
-}
-
-function countUpStats(strip) {
-    const duration = 1100;
-    strip.querySelectorAll('dd').forEach((dd) => {
-        const node = dd.firstChild;
-        if (!node || node.nodeType !== Node.TEXT_NODE) return;
-        const match = node.textContent.match(/^([\d.]+)(.*)$/);
-        if (!match) return;
-
-        const target = parseFloat(match[1]);
-        const decimals = (match[1].split('.')[1] || '').length;
-        const suffix = match[2];
-        const start = performance.now();
-
-        const tick = (now) => {
-            const t = Math.min((now - start) / duration, 1);
-            const eased = 1 - Math.pow(1 - t, 3);
-            node.textContent = (target * eased).toFixed(decimals) + suffix;
-            if (t < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-    });
 }
 
 // ===== SERVICE WORKER =====
